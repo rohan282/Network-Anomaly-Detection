@@ -33,15 +33,14 @@ This project trains a Random Forest classifier to:
 - **Model**: Random Forest Classifier
 
 ## Project Structure
-
-
+```text
 Network-Anomaly-Detection/
 │
 ├── network_anomaly.ipynb        # Main Jupyter notebook
 ├── network_anomaly_model.joblib # Saved trained model
 ├── README.md                    # Project documentation
 └── .gitignore                   # Git ignore rules
-
+```
 
 ## Workflow
 
